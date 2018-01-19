@@ -4,7 +4,6 @@ This App has basically two main function which are found in the "navigation draw
 
 1. Start (main function)
 2. History
---
 3. Tutorial
 
 The third function is not a new function by itself, it only recalls the tutorial. 
@@ -15,7 +14,7 @@ You are able to click on one of the apps, and a list unfolds and shows you a Det
 There are some settings for an option, which are found in the navigation drawer as well.
 If you select the detailed mode, it is possible to enter one connection by clicking in the in the DetailedList. There you can see a lot of information about this connection, for example the "User-ID", "App-Version" and so on.
 
-You can stop the monitor process by a second click on the float Button (white quadrat) in the bottom right.
+You can stop the monitor process by a second click on the float Button (white qua drat) in the bottom right.
 
 2. History:
 This function will show the history of the past connections for the selected apps. All the connections for the selected apps are stored in a Data Base. The data base can be cleaned by pushing the button on the top left "delete Database".
