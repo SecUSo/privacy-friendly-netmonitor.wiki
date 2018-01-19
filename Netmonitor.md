@@ -4,7 +4,8 @@ This App has basically two main function which are found in the "navigation draw
 
 1. Start (main function)
 2. History
-[3. Tutorial]
+----
+3. Tutorial
 
 The third function is not a new function by itself, it only recalls the tutorial. 
 
