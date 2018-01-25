@@ -1,4 +1,4 @@
-The database connection is realised with the open-source software project greenDao:  
+The database connection is realized with the open-source software project greenDao:  
 http://greenrobot.org/greendao/  
 
 The github can be found here:  
