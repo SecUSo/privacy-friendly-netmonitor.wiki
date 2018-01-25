@@ -43,17 +43,17 @@ Privacy Friendly Net Monitor is a non-root variant of TLSMetric android app (htt
 
 ### Contributors ###
 
-App Icon:</br>
-Markus Hau
+App Icon:</br>  
+Markus Hau  
 
-Developers:</br>
-Felix Tsala Schiller</br>
-Tobias Burger</br>
-Marco Egermaier
+Developers:  
+Felix Tsala Schiller 
+Tobias Burger</br>  
+Marco Egermaier  
 
-Contributors (Github):</br>
-Yonjuni </br>
-Kamuno</br>
-di72nn</br>
-stevesoltys</br>
-FroggieFrog 
+Contributors (Github):  
+Yonjuni </br>  
+Kamuno</br>  
+di72nn</br>  
+stevesoltys</br>  
+FroggieFrog  
