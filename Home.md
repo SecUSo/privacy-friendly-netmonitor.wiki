@@ -1,43 +1,29 @@
-Welcome to the privacy-friendly-netmonitor wiki!
+This app monitors active network sockets and provides information on the scanned connections and apps. The invoking app is identified and listed with it's name, package and icon. The Connection's local and remote socket information (ip/port) is displayed along with a resolved hostname information and protocol evaluation based on well-known ports. Known un-/encrypted protocols are automatically marked. Additional features can be activated in the settings tab. This includes a panel for detailed technical information on connections, a logging functionality to keep scan results, and a remote analysis of TLS-Servers via SSL-Labs API.
 
-This App has basically two main function which are found in the "navigation drawer":
+This app is optimized regarding the user’s privacy. It doesn’t use any tracking mechanisms, neither it displays any advertisement. It belongs to the Privacy Friendly Apps group developed by the SECUSO research group at Technische Universität Darmstadt, Germany.
 
-1. Start (main function)
-2. History
-3. Tutorial
+Motivation This application has been developed to raise user awareness for the constant and unobserved communication behaviour of mobil device application. Additionally a coarse, technical analysis of the connections can help to identify unsecure, privacy-violating or malicious communicating behaviour of installed applications.
 
-The third function is not a new function by itself, it only recalls the tutorial. 
+Building API Reference Mininum SDK: 17 Target SDK: 23
 
-1. Start:
-Once you open this function, you are able to start the NetMonitor by clicking on the ActionFloat-Button on the right bottom. Once you pressed this button, all connection to the Internet are monitored. You have have to refresh this side, by swiping the whole side done (common refresh function). Then a list of all Apps will appear, all of them have connection to the Internet in the moment of the start of the monitoring.
-You are able to click on one of the apps, and a list unfolds and shows you a Detailedlist of the the connection.
-There are some settings for an option, which are found in the navigation drawer as well.
-If you select the detailed mode, it is possible to enter one connection by clicking in the in the DetailedList. There you can see a lot of information about this connection, for example the "User-ID", "App-Version" and so on.
+Setup Android Studio 2.2.2 Future Enhancements possible additional features
 
-You can stop the monitor process by a second click on the float Button (white qua drat) in the bottom right.
+raw socket inspection ip locating feature export of identified information display of additional remote host information (SSLLabs) long term goal: addtitional active service, perfoming (deep) packet inspection with VPN-Capture implementation License Privacy Friendly Net Monitor is licensed under the GPLv3. Copyright (C) 2015 - 2018 Felix Tsala Schiller
 
-2. History:
-This function will show the history of the past connections for the selected apps. All the connections for the selected apps are stored in a Data Base. The data base can be cleaned by pushing the button on the top left "delete Database".
-You can select the apps for the history by clicking in the bottom right float button.
-A list with all installed apps are presented. By pushing the swipe button to the right the app is selected for monitoring the history. It is possible to sort the app list by various critaria (alphabetic and installed date). As well it is possible to search for an appName by using the magnifying glass. By pressing the bin all apps will be unselected.
-You can return by pressing the arrow back in the top left.
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
-Back to the first history page.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
 
-Now you can unfold the list, like it was possible in the monitoring function as well.
-But you can also do a long click on one of the apps, which directs you to the charts.
+You should have received a copy of the GNU General Public License along with this program. If not, see http://www.gnu.org/licenses/.
 
-The chart simply present you all the connection for the last "day" / "week" / "month".
-On the bottom you see the connections in a list. You are able to click at one of the connections and the already known detail view is presented.
-It is possible to click at one of the bars in the chart, and the connection list at the bottom is filtered according to the selection.
+The icons used in the nagivation drawer are licensed under the CC BY 2.5. In addition to them the app uses icons from Google Design Material Icons licensed under Apache License Version 2.0. All other images (the logo of Privacy Friendly Apps, the SECUSO logo, the app logos and the spash screen icon) copyright Technische Universtität Darmstadt (2016-2018).
 
-You can return by clicking at the top left arrow, to return from the chart view.
+This application uses SSL Labs APIs v1.24.4 by Qualys SSL Labs (Terms of use: https://www.ssllabs.com/downloads/Qualys_SSL_Labs_Terms_of_Use.pdf) and Java SSL Labs API by Björn Roland GLicense: GPLv3, https://github.com/bjoernr-de/java-ssllabs-api)
 
-More functions in the navigation drawer:
+Privacy Friendly Net Monitor is a non-root variant of TLSMetric android app (https://bitbucket.org/schillef/tlsmetric/overview) by Felix Tsala Schiller.
 
-There are the mentioned settings. In the settiings there is one point where you can choose if the encryption status is colored or not. The standard is set to true, so the encryption status is colored red, green or grey for unkown.
+Contributors App Icon: Markus Hau
 
-In the help function, we implemented a few questions that may help the user to understand some of the functions.
+Developer: Felix Tsala Schiller
 
-
-This description should help to get started with this app. So now it is your turn to try it out and to give some feedback!!!
+Contributors (Github): Yonjuni Kamuno di72nn stevesoltys FroggieFrog
